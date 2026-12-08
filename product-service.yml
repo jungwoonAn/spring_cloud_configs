@@ -1,6 +1,4 @@
 spring :
-  application:
-    name: product-service
   kafka:
     kafka-server: localhost:9092
     consumer:
