@@ -24,3 +24,12 @@ spring :
     hibernate:
       ddl-auto: create
     show_sql: true
+
+  cloud:
+    bus:
+      enabled: true
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
