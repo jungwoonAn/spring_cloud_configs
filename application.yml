@@ -28,6 +28,10 @@ spring :
   cloud:
     bus:
       enabled: true
+    stream:
+      bindings:
+        springCloudBusInput:
+          group: ${spring.application.name}-${random.uuid}
   rabbitmq:
     host: localhost
     port: 5672
